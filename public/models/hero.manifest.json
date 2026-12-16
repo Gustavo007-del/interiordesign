@@ -1,0 +1,1158 @@
+{
+  "file": "public/models/hero.glb",
+  "bytes": 5790828,
+  "triangles": 79064,
+  "meshes": 200,
+  "materials": 10,
+  "images": [
+    {
+      "name": "nor_gl",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "metal_plate_02__ao__1024-metal_plate_02__rough__1024",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "diffuse",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "nor_gl",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "undyed",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "nor_gl",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "white_plaster_02__ao__1024-white_plaster_02__rough__1024",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "diffuse",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "nor_gl",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "white_plaster_02__ao__2048-white_plaster_02__rough__2048",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "diffuse",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "nor_gl",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "natural_walnut_veneer__ao__2048-natural_walnut_veneer__rough__2048",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "diffuse",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "nor_gl",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "marble_01__ao__2048-marble_01__rough__2048",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "diffuse",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "nor_gl",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "fabric_pattern_07__ao__2048-fabric_pattern_07__rough__2048",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "undyed",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "models": [
+    {
+      "name": "Artwork_Brass_Frame_0",
+      "triangles": 188
+    },
+    {
+      "name": "Artwork_Brass_Frame_1",
+      "triangles": 188
+    },
+    {
+      "name": "Artwork_Linen_Ground_0",
+      "triangles": 188
+    },
+    {
+      "name": "Artwork_Linen_Ground_1",
+      "triangles": 188
+    },
+    {
+      "name": "Artwork_Relief_0",
+      "triangles": 892
+    },
+    {
+      "name": "Artwork_Relief_1",
+      "triangles": 892
+    },
+    {
+      "name": "Ceiling_Plastershell",
+      "triangles": 188
+    },
+    {
+      "name": "Chair_Sage_Seat",
+      "triangles": 892
+    },
+    {
+      "name": "Chair_Scalloped_Back",
+      "triangles": 892
+    },
+    {
+      "name": "Chair_Swivel_Base",
+      "triangles": 892
+    },
+    {
+      "name": "Console_Pier_1",
+      "triangles": 892
+    },
+    {
+      "name": "Console_Pier_-1",
+      "triangles": 892
+    },
+    {
+      "name": "Console_Stoneware",
+      "triangles": 860
+    },
+    {
+      "name": "Console_Walnut_Top",
+      "triangles": 892
+    },
+    {
+      "name": "Cove_Bronze_Lip",
+      "triangles": 188
+    },
+    {
+      "name": "Cove_Indirect_Emissive",
+      "triangles": 188
+    },
+    {
+      "name": "Curtain_Pleated_1",
+      "triangles": 8640
+    },
+    {
+      "name": "Curtain_Pleated_2",
+      "triangles": 8640
+    },
+    {
+      "name": "Floor_Travertine",
+      "triangles": 188
+    },
+    {
+      "name": "Gallery_Walnut_Reed_00",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_01",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_02",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_03",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_04",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_05",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_06",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_07",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_08",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_09",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_10",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_11",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_12",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_13",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_14",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_15",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_16",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_17",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_18",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_19",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_20",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_21",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_22",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_23",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_24",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_25",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_26",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_27",
+      "triangles": 428
+    },
+    {
+      "name": "Gallery_Walnut_Reed_28",
+      "triangles": 428
+    },
+    {
+      "name": "Lamp_Floor_Base",
+      "triangles": 380
+    },
+    {
+      "name": "Lamp_Floor_Emissive",
+      "triangles": 380
+    },
+    {
+      "name": "Lamp_Floor_Stem",
+      "triangles": 380
+    },
+    {
+      "name": "Parquet_Board_01",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_02",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_03",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_04",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_05",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_06",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_07",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_08",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_09",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_10",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_11",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_12",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_13",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_14",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_15",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_16",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_17",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_18",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_19",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_20",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_21",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_22",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_23",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_24",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_25",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_26",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_27",
+      "triangles": 188
+    },
+    {
+      "name": "Parquet_Board_28",
+      "triangles": 188
+    },
+    {
+      "name": "Plant_Branch_0",
+      "triangles": 380
+    },
+    {
+      "name": "Plant_Branch_1",
+      "triangles": 380
+    },
+    {
+      "name": "Plant_Branch_2",
+      "triangles": 380
+    },
+    {
+      "name": "Plant_Branch_3",
+      "triangles": 380
+    },
+    {
+      "name": "Plant_Branch_4",
+      "triangles": 380
+    },
+    {
+      "name": "Plant_Branch_5",
+      "triangles": 380
+    },
+    {
+      "name": "Plant_Branch_6",
+      "triangles": 380
+    },
+    {
+      "name": "Plant_Branch_7",
+      "triangles": 380
+    },
+    {
+      "name": "Plant_Branch_8",
+      "triangles": 380
+    },
+    {
+      "name": "Plant_Branch_9",
+      "triangles": 380
+    },
+    {
+      "name": "Plant_Courtyard_Pot",
+      "triangles": 860
+    },
+    {
+      "name": "Plant_Olive_Leaf_0_0",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_0_1",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_0_2",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_0_3",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_0_4",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_0_5",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_0_6",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_0_7",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_1_0",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_1_1",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_1_2",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_1_3",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_1_4",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_1_5",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_1_6",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_1_7",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_2_0",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_2_1",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_2_2",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_2_3",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_2_4",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_2_5",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_2_6",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_2_7",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_3_0",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_3_1",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_3_2",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_3_3",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_3_4",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_3_5",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_3_6",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_3_7",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_4_0",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_4_1",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_4_2",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_4_3",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_4_4",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_4_5",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_4_6",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_4_7",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_5_0",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_5_1",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_5_2",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_5_3",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_5_4",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_5_5",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_5_6",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_5_7",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_6_0",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_6_1",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_6_2",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_6_3",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_6_4",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_6_5",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_6_6",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_6_7",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_7_0",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_7_1",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_7_2",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_7_3",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_7_4",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_7_5",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_7_6",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_7_7",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_8_0",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_8_1",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_8_2",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_8_3",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_8_4",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_8_5",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_8_6",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_8_7",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_9_0",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_9_1",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_9_2",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_9_3",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_9_4",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_9_5",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_9_6",
+      "triangles": 64
+    },
+    {
+      "name": "Plant_Olive_Leaf_9_7",
+      "triangles": 64
+    },
+    {
+      "name": "Rug_Bound_Wool",
+      "triangles": 892
+    },
+    {
+      "name": "Shelf_Ceramic_0",
+      "triangles": 860
+    },
+    {
+      "name": "Shelf_Ceramic_1",
+      "triangles": 860
+    },
+    {
+      "name": "Shelf_Floating_0",
+      "triangles": 188
+    },
+    {
+      "name": "Shelf_Floating_1",
+      "triangles": 188
+    },
+    {
+      "name": "Shelf_Folio_0_0",
+      "triangles": 188
+    },
+    {
+      "name": "Shelf_Folio_0_1",
+      "triangles": 188
+    },
+    {
+      "name": "Shelf_Folio_0_2",
+      "triangles": 188
+    },
+    {
+      "name": "Shelf_Folio_1_0",
+      "triangles": 188
+    },
+    {
+      "name": "Shelf_Folio_1_1",
+      "triangles": 188
+    },
+    {
+      "name": "Shelf_Folio_1_2",
+      "triangles": 188
+    },
+    {
+      "name": "Sofa_Arm_1",
+      "triangles": 892
+    },
+    {
+      "name": "Sofa_Arm_-1",
+      "triangles": 892
+    },
+    {
+      "name": "Sofa_Crescent_Back",
+      "triangles": 892
+    },
+    {
+      "name": "Sofa_Main",
+      "triangles": 892
+    },
+    {
+      "name": "Sofa_Recessed_Plinth",
+      "triangles": 892
+    },
+    {
+      "name": "Sofa_Saddle_Stitches",
+      "triangles": 3960
+    },
+    {
+      "name": "Sofa_Seat",
+      "triangles": 892
+    },
+    {
+      "name": "Sofa_Seat_Welt",
+      "triangles": 6144
+    },
+    {
+      "name": "Table_Bud_Vase",
+      "triangles": 860
+    },
+    {
+      "name": "Table_Fluted_Foot_0",
+      "triangles": 380
+    },
+    {
+      "name": "Table_Fluted_Foot_1",
+      "triangles": 380
+    },
+    {
+      "name": "Table_Honed_Marble",
+      "triangles": 892
+    },
+    {
+      "name": "Table_Trinket_Dish",
+      "triangles": 476
+    },
+    {
+      "name": "Wall_Entry",
+      "triangles": 188
+    },
+    {
+      "name": "Wall_Gallery",
+      "triangles": 188
+    },
+    {
+      "name": "Window_Bronze_Mullion_0",
+      "triangles": 188
+    },
+    {
+      "name": "Window_Bronze_Mullion_1",
+      "triangles": 188
+    },
+    {
+      "name": "Window_Bronze_Mullion_2",
+      "triangles": 188
+    },
+    {
+      "name": "Window_Bronze_Mullion_3",
+      "triangles": 188
+    }
+  ],
+  "materialSlots": [
+    {
+      "name": "Brass | satin patina",
+      "source": "Poly Haven",
+      "asset": "metal_plate_02",
+      "url": "https://polyhaven.com/a/metal_plate_02",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "linearTint": [
+        0.88,
+        0.5,
+        0.19
+      ],
+      "finish": "Brass-coloured metal plate scan; alloy unverified",
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "metal_plate_02__ao__1024-metal_plate_02__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "metal_plate_02__ao__1024-metal_plate_02__rough__1024"
+      }
+    },
+    {
+      "name": "Linen | flax",
+      "source": "Poly Haven",
+      "asset": "fabric_pattern_07",
+      "url": "https://polyhaven.com/a/fabric_pattern_07",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "col_1",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+      "linearTint": [
+        0.94,
+        0.83,
+        0.67
+      ],
+      "textures": {
+        "albedo": "undyed",
+        "roughness": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024"
+      }
+    },
+    {
+      "name": "Ceramic | umber",
+      "source": "Poly Haven",
+      "asset": "white_plaster_02",
+      "url": "https://polyhaven.com/a/white_plaster_02",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "linearTint": [
+        0.12,
+        0.061,
+        0.034
+      ],
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "white_plaster_02__ao__1024-white_plaster_02__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "white_plaster_02__ao__1024-white_plaster_02__rough__1024"
+      }
+    },
+    {
+      "name": "Velvet | olive",
+      "source": "Poly Haven",
+      "asset": "fabric_pattern_07",
+      "url": "https://polyhaven.com/a/fabric_pattern_07",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "col_1",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+      "linearTint": [
+        0.29,
+        0.38,
+        0.16
+      ],
+      "textures": {
+        "albedo": "undyed",
+        "roughness": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024"
+      }
+    },
+    {
+      "name": "Plaster | mushroom",
+      "source": "Poly Haven",
+      "asset": "white_plaster_02",
+      "url": "https://polyhaven.com/a/white_plaster_02",
+      "resolution": 2048,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "white_plaster_02__ao__2048-white_plaster_02__rough__2048",
+        "normal": "nor_gl",
+        "occlusion": "white_plaster_02__ao__2048-white_plaster_02__rough__2048"
+      }
+    },
+    {
+      "name": "Walnut | open grain",
+      "source": "Poly Haven",
+      "asset": "natural_walnut_veneer",
+      "url": "https://polyhaven.com/a/natural_walnut_veneer",
+      "resolution": 2048,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "natural_walnut_veneer__ao__2048-natural_walnut_veneer__rough__2048",
+        "normal": "nor_gl",
+        "occlusion": "natural_walnut_veneer__ao__2048-natural_walnut_veneer__rough__2048"
+      }
+    },
+    {
+      "name": "Parchment | lamp glow",
+      "source": "Poly Haven",
+      "asset": "fabric_pattern_07",
+      "url": "https://polyhaven.com/a/fabric_pattern_07",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "col_1",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+      "linearTint": [
+        0.98,
+        0.83,
+        0.54
+      ],
+      "textures": {
+        "albedo": "undyed",
+        "roughness": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024"
+      }
+    },
+    {
+      "name": "Marble | honed slab",
+      "source": "Poly Haven",
+      "asset": "marble_01",
+      "url": "https://polyhaven.com/a/marble_01",
+      "resolution": 2048,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "marble_01__ao__2048-marble_01__rough__2048",
+        "normal": "nor_gl",
+        "occlusion": "marble_01__ao__2048-marble_01__rough__2048"
+      }
+    },
+    {
+      "name": "Wool | sand rib",
+      "source": "Poly Haven",
+      "asset": "fabric_pattern_07",
+      "url": "https://polyhaven.com/a/fabric_pattern_07",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "col_1",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+      "linearTint": [
+        0.65,
+        0.5,
+        0.34
+      ],
+      "textures": {
+        "albedo": "undyed",
+        "roughness": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024"
+      }
+    },
+    {
+      "name": "Boucle | oatmeal",
+      "source": "Poly Haven",
+      "asset": "fabric_pattern_07",
+      "url": "https://polyhaven.com/a/fabric_pattern_07",
+      "resolution": 2048,
+      "channels": {
+        "albedo": "col_1",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+      "linearTint": [
+        0.98,
+        0.89,
+        0.71
+      ],
+      "textures": {
+        "albedo": "undyed",
+        "roughness": "fabric_pattern_07__ao__2048-fabric_pattern_07__rough__2048",
+        "normal": "nor_gl",
+        "occlusion": "fabric_pattern_07__ao__2048-fabric_pattern_07__rough__2048"
+      }
+    }
+  ],
+  "architecturalAO": {
+    "file": "hero.ao.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "source": "procedural-baked: ray-traced in Blender from room geometry",
+    "projection": "hero.ao.json"
+  }
+}

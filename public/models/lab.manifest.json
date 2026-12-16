@@ -1,0 +1,272 @@
+{
+  "file": "public/models/lab.glb",
+  "bytes": 2473772,
+  "triangles": 14172,
+  "meshes": 7,
+  "materials": 7,
+  "images": [
+    {
+      "name": "nor_gl",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "metal_plate_02__ao__1024-metal_plate_02__rough__1024",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "diffuse",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "nor_gl",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "undyed",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "nor_gl",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "marble_01__ao__2048-marble_01__rough__2048",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "diffuse",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "nor_gl",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "terrazzo_tiles__ao__1024-terrazzo_tiles__rough__1024",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "diffuse",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "nor_gl",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "natural_walnut_veneer__ao__2048-natural_walnut_veneer__rough__2048",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "diffuse",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "models": [
+    {
+      "name": "Sample_Brass.001",
+      "triangles": 668
+    },
+    {
+      "name": "Sample_Glass.001",
+      "triangles": 668
+    },
+    {
+      "name": "Sample_Linen.001",
+      "triangles": 5080
+    },
+    {
+      "name": "Sample_Marble.001",
+      "triangles": 892
+    },
+    {
+      "name": "Sample_Terrazzo.001",
+      "triangles": 892
+    },
+    {
+      "name": "Sample_Velvet.001",
+      "triangles": 5080
+    },
+    {
+      "name": "Sample_Walnut.001",
+      "triangles": 892
+    }
+  ],
+  "materialSlots": [
+    {
+      "name": "Brass | satin patina.002",
+      "source": "Poly Haven",
+      "asset": "metal_plate_02",
+      "url": "https://polyhaven.com/a/metal_plate_02",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "linearTint": [
+        0.88,
+        0.5,
+        0.19
+      ],
+      "finish": "Brass-coloured metal plate scan; alloy unverified",
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "metal_plate_02__ao__1024-metal_plate_02__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "metal_plate_02__ao__1024-metal_plate_02__rough__1024"
+      }
+    },
+    {
+      "name": "Glass | clear green edge.001",
+      "source": "Poly Haven",
+      "asset": "metal_plate_02",
+      "url": "https://polyhaven.com/a/metal_plate_02",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "linearTint": [
+        0.9,
+        0.99,
+        0.94
+      ],
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "metal_plate_02__ao__1024-metal_plate_02__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "metal_plate_02__ao__1024-metal_plate_02__rough__1024"
+      }
+    },
+    {
+      "name": "Linen | flax.002",
+      "source": "Poly Haven",
+      "asset": "fabric_pattern_07",
+      "url": "https://polyhaven.com/a/fabric_pattern_07",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "col_1",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+      "linearTint": [
+        0.94,
+        0.83,
+        0.67
+      ],
+      "textures": {
+        "albedo": "undyed",
+        "roughness": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024"
+      }
+    },
+    {
+      "name": "Marble | honed slab.002",
+      "source": "Poly Haven",
+      "asset": "marble_01",
+      "url": "https://polyhaven.com/a/marble_01",
+      "resolution": 2048,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "marble_01__ao__2048-marble_01__rough__2048",
+        "normal": "nor_gl",
+        "occlusion": "marble_01__ao__2048-marble_01__rough__2048"
+      }
+    },
+    {
+      "name": "Terrazzo | shell and chalk.001",
+      "source": "Poly Haven",
+      "asset": "terrazzo_tiles",
+      "url": "https://polyhaven.com/a/terrazzo_tiles",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "terrazzo_tiles__ao__1024-terrazzo_tiles__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "terrazzo_tiles__ao__1024-terrazzo_tiles__rough__1024"
+      }
+    },
+    {
+      "name": "Velvet | olive.002",
+      "source": "Poly Haven",
+      "asset": "fabric_pattern_07",
+      "url": "https://polyhaven.com/a/fabric_pattern_07",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "col_1",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+      "linearTint": [
+        0.29,
+        0.38,
+        0.16
+      ],
+      "textures": {
+        "albedo": "undyed",
+        "roughness": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024"
+      }
+    },
+    {
+      "name": "Walnut | open grain.002",
+      "source": "Poly Haven",
+      "asset": "natural_walnut_veneer",
+      "url": "https://polyhaven.com/a/natural_walnut_veneer",
+      "resolution": 2048,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "natural_walnut_veneer__ao__2048-natural_walnut_veneer__rough__2048",
+        "normal": "nor_gl",
+        "occlusion": "natural_walnut_veneer__ao__2048-natural_walnut_veneer__rough__2048"
+      }
+    }
+  ]
+}

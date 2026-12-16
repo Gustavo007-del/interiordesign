@@ -1,0 +1,778 @@
+{
+  "atlas": "hero.ao.png",
+  "size": [
+    2048,
+    2048
+  ],
+  "projection": "Convert glTF world (x,y,z) to Blender (x,-z,y); normalize selected axes by bounds and remap into uvRect. Apply only to inward-facing plane.",
+  "surfaces": {
+    "Floor_Travertine": {
+      "blenderWorldMin": [
+        -4.199999809265137,
+        -3.799999952316284,
+        -0.1599999964237213
+      ],
+      "blenderWorldMax": [
+        4.199999809265137,
+        3.799999952316284,
+        0.0
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.0,
+        1,
+        0.2783203125
+      ]
+    },
+    "Parquet_Board_01": {
+      "blenderWorldMin": [
+        -3.678999900817871,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -3.4210000038146973,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.2783203125,
+        1,
+        0.2861328125
+      ]
+    },
+    "Parquet_Board_02": {
+      "blenderWorldMin": [
+        -3.4189999103546143,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -3.1610000133514404,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.2861328125,
+        1,
+        0.2939453125
+      ]
+    },
+    "Parquet_Board_03": {
+      "blenderWorldMin": [
+        -3.1589999198913574,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -2.9010000228881836,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.2939453125,
+        1,
+        0.3017578125
+      ]
+    },
+    "Parquet_Board_04": {
+      "blenderWorldMin": [
+        -2.8989999294281006,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -2.6410000324249268,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.3017578125,
+        1,
+        0.3095703125
+      ]
+    },
+    "Parquet_Board_05": {
+      "blenderWorldMin": [
+        -2.6389999389648438,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -2.38100004196167,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.3095703125,
+        1,
+        0.3173828125
+      ]
+    },
+    "Parquet_Board_06": {
+      "blenderWorldMin": [
+        -2.378999948501587,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -2.121000051498413,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.3173828125,
+        1,
+        0.3251953125
+      ]
+    },
+    "Parquet_Board_07": {
+      "blenderWorldMin": [
+        -2.11899995803833,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -1.8610000610351562,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.3251953125,
+        1,
+        0.3330078125
+      ]
+    },
+    "Parquet_Board_08": {
+      "blenderWorldMin": [
+        -1.8589999675750732,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -1.6010000705718994,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.3330078125,
+        1,
+        0.3408203125
+      ]
+    },
+    "Parquet_Board_09": {
+      "blenderWorldMin": [
+        -1.5989999771118164,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -1.3410000801086426,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.3408203125,
+        1,
+        0.3486328125
+      ]
+    },
+    "Parquet_Board_10": {
+      "blenderWorldMin": [
+        -1.3389999866485596,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -1.0810000896453857,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.3486328125,
+        1,
+        0.3564453125
+      ]
+    },
+    "Parquet_Board_11": {
+      "blenderWorldMin": [
+        -1.0789999961853027,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -0.8209999799728394,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.3564453125,
+        1,
+        0.3642578125
+      ]
+    },
+    "Parquet_Board_12": {
+      "blenderWorldMin": [
+        -0.8190000057220459,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -0.5609999895095825,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.3642578125,
+        1,
+        0.3720703125
+      ]
+    },
+    "Parquet_Board_13": {
+      "blenderWorldMin": [
+        -0.5590000152587891,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -0.3009999990463257,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.3720703125,
+        1,
+        0.3798828125
+      ]
+    },
+    "Parquet_Board_14": {
+      "blenderWorldMin": [
+        -0.29899999499320984,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -0.04100000858306885,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.3798828125,
+        1,
+        0.3876953125
+      ]
+    },
+    "Parquet_Board_15": {
+      "blenderWorldMin": [
+        -0.03899998962879181,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        0.21899999678134918,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.3876953125,
+        1,
+        0.3955078125
+      ]
+    },
+    "Parquet_Board_16": {
+      "blenderWorldMin": [
+        0.22100000083446503,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        0.4789999723434448,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.3955078125,
+        1,
+        0.4033203125
+      ]
+    },
+    "Parquet_Board_17": {
+      "blenderWorldMin": [
+        0.48100000619888306,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        0.7390000224113464,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.4033203125,
+        1,
+        0.4111328125
+      ]
+    },
+    "Parquet_Board_18": {
+      "blenderWorldMin": [
+        0.7409999966621399,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        0.9990000128746033,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.4111328125,
+        1,
+        0.4189453125
+      ]
+    },
+    "Parquet_Board_19": {
+      "blenderWorldMin": [
+        1.0010000467300415,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        1.2589999437332153,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.4189453125,
+        1,
+        0.4267578125
+      ]
+    },
+    "Parquet_Board_20": {
+      "blenderWorldMin": [
+        1.2610000371932983,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        1.5189999341964722,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.4267578125,
+        1,
+        0.4345703125
+      ]
+    },
+    "Parquet_Board_21": {
+      "blenderWorldMin": [
+        1.5210000276565552,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        1.778999924659729,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.4345703125,
+        1,
+        0.4423828125
+      ]
+    },
+    "Parquet_Board_22": {
+      "blenderWorldMin": [
+        1.781000018119812,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        2.0390000343322754,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.4423828125,
+        1,
+        0.4501953125
+      ]
+    },
+    "Parquet_Board_23": {
+      "blenderWorldMin": [
+        2.0410001277923584,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        2.2990000247955322,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.4501953125,
+        1,
+        0.4580078125
+      ]
+    },
+    "Parquet_Board_24": {
+      "blenderWorldMin": [
+        2.3010001182556152,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        2.559000015258789,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.4580078125,
+        1,
+        0.4658203125
+      ]
+    },
+    "Parquet_Board_25": {
+      "blenderWorldMin": [
+        2.561000108718872,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        2.819000005722046,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.4658203125,
+        1,
+        0.4736328125
+      ]
+    },
+    "Parquet_Board_26": {
+      "blenderWorldMin": [
+        2.821000099182129,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        3.0789999961853027,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.4736328125,
+        1,
+        0.4814453125
+      ]
+    },
+    "Parquet_Board_27": {
+      "blenderWorldMin": [
+        3.0810000896453857,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        3.3389999866485596,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.4814453125,
+        1,
+        0.4892578125
+      ]
+    },
+    "Parquet_Board_28": {
+      "blenderWorldMin": [
+        3.3410000801086426,
+        -3.5249998569488525,
+        0.0
+      ],
+      "blenderWorldMax": [
+        3.5989999771118164,
+        3.325000047683716,
+        0.017999999225139618
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.4892578125,
+        1,
+        0.4970703125
+      ]
+    },
+    "Wall_Gallery": {
+      "blenderWorldMin": [
+        -4.199999809265137,
+        3.630000114440918,
+        0.0
+      ],
+      "blenderWorldMax": [
+        4.199999809265137,
+        3.7899999618530273,
+        3.259999990463257
+      ],
+      "projectionAxes": [
+        0,
+        2
+      ],
+      "normalAxis": 1,
+      "normalSign": -1,
+      "uvRect": [
+        0,
+        0.4970703125,
+        1,
+        0.61669921875
+      ]
+    },
+    "Wall_Entry": {
+      "blenderWorldMin": [
+        -4.200000286102295,
+        -3.799999952316284,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -4.059999942779541,
+        3.799999952316284,
+        3.259999990463257
+      ],
+      "projectionAxes": [
+        1,
+        2
+      ],
+      "normalAxis": 0,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.61669921875,
+        1,
+        0.724609375
+      ]
+    },
+    "Ceiling_Plastershell": {
+      "blenderWorldMin": [
+        -4.199999809265137,
+        -3.799999952316284,
+        3.299999952316284
+      ],
+      "blenderWorldMax": [
+        4.199999809265137,
+        3.799999952316284,
+        3.419999837875366
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": -1,
+      "uvRect": [
+        0,
+        0.724609375,
+        1,
+        1.0
+      ]
+    }
+  }
+}

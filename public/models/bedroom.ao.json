@@ -1,0 +1,82 @@
+{
+  "atlas": "bedroom.ao.png",
+  "size": [
+    2048,
+    2048
+  ],
+  "projection": "Convert glTF world (x,y,z) to Blender (x,-z,y); normalize selected axes by bounds and remap into uvRect. Apply only to inward-facing plane.",
+  "surfaces": {
+    "Floor_Oak.001": {
+      "blenderWorldMin": [
+        -3.5,
+        -3.0,
+        -0.12999999523162842
+      ],
+      "blenderWorldMax": [
+        3.5,
+        3.0,
+        0.0
+      ],
+      "projectionAxes": [
+        0,
+        1
+      ],
+      "normalAxis": 2,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.0,
+        1,
+        0.51025390625
+      ]
+    },
+    "Wall_Polished_Plaster.001": {
+      "blenderWorldMin": [
+        -3.5,
+        2.9200000762939453,
+        0.0
+      ],
+      "blenderWorldMax": [
+        3.5,
+        3.0,
+        3.0999999046325684
+      ],
+      "projectionAxes": [
+        0,
+        2
+      ],
+      "normalAxis": 1,
+      "normalSign": -1,
+      "uvRect": [
+        0,
+        0.51025390625,
+        1,
+        0.77392578125
+      ]
+    },
+    "Wall_Entry_Return.001": {
+      "blenderWorldMin": [
+        -3.5,
+        -3.0,
+        0.0
+      ],
+      "blenderWorldMax": [
+        -3.4200000762939453,
+        3.0,
+        3.0999999046325684
+      ],
+      "projectionAxes": [
+        1,
+        2
+      ],
+      "normalAxis": 0,
+      "normalSign": 1,
+      "uvRect": [
+        0,
+        0.77392578125,
+        1,
+        1.0
+      ]
+    }
+  }
+}

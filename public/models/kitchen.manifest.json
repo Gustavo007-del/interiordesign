@@ -1,0 +1,767 @@
+{
+  "file": "public/models/kitchen.glb",
+  "bytes": 5494084,
+  "triangles": 41140,
+  "meshes": 115,
+  "materials": 8,
+  "images": [
+    {
+      "name": "nor_gl",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "marble_01__ao__2048-marble_01__rough__2048",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "diffuse",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "nor_gl",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "metal_plate_02__ao__1024-metal_plate_02__rough__1024",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "diffuse",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "nor_gl",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "natural_walnut_veneer__ao__2048-natural_walnut_veneer__rough__2048",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "diffuse",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "nor_gl",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "fabric_pattern_07__ao__2048-fabric_pattern_07__rough__2048",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "undyed",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "nor_gl",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "white_plaster_02__ao__1024-white_plaster_02__rough__1024",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "diffuse",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "nor_gl",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "undyed",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "nor_gl",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "white_plaster_02__ao__2048-white_plaster_02__rough__2048",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "name": "diffuse",
+      "width": 2048,
+      "height": 2048
+    }
+  ],
+  "models": [
+    {
+      "name": "Backsplash_Honed_Slab",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Finger_Pull_00",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Finger_Pull_01",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Finger_Pull_02",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Finger_Pull_03",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Finger_Pull_04",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Finger_Pull_05",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Finger_Pull_06",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Finger_Pull_07",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Front_00",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Front_01",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Front_02",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Front_03",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Front_04",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Front_05",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Front_06",
+      "triangles": 188
+    },
+    {
+      "name": "Cabinet_Front_07",
+      "triangles": 188
+    },
+    {
+      "name": "Chair_0_Leg_0",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_0_Leg_1",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_0_Leg_2",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_0_Leg_3",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_1_Leg_0",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_1_Leg_1",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_1_Leg_2",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_1_Leg_3",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_2_Leg_0",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_2_Leg_1",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_2_Leg_2",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_2_Leg_3",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_3_Leg_0",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_3_Leg_1",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_3_Leg_2",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_3_Leg_3",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_4_Leg_0",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_4_Leg_1",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_4_Leg_2",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_4_Leg_3",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_5_Leg_0",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_5_Leg_1",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_5_Leg_2",
+      "triangles": 380
+    },
+    {
+      "name": "Chair_5_Leg_3",
+      "triangles": 380
+    },
+    {
+      "name": "Counter_Back_Run",
+      "triangles": 188
+    },
+    {
+      "name": "Dining_Chair_Back_0",
+      "triangles": 892
+    },
+    {
+      "name": "Dining_Chair_Back_1",
+      "triangles": 892
+    },
+    {
+      "name": "Dining_Chair_Back_2",
+      "triangles": 892
+    },
+    {
+      "name": "Dining_Chair_Back_3",
+      "triangles": 892
+    },
+    {
+      "name": "Dining_Chair_Back_4",
+      "triangles": 892
+    },
+    {
+      "name": "Dining_Chair_Back_5",
+      "triangles": 892
+    },
+    {
+      "name": "Dining_Chair_Seat_0",
+      "triangles": 892
+    },
+    {
+      "name": "Dining_Chair_Seat_1",
+      "triangles": 892
+    },
+    {
+      "name": "Dining_Chair_Seat_2",
+      "triangles": 892
+    },
+    {
+      "name": "Dining_Chair_Seat_3",
+      "triangles": 892
+    },
+    {
+      "name": "Dining_Chair_Seat_4",
+      "triangles": 892
+    },
+    {
+      "name": "Dining_Chair_Seat_5",
+      "triangles": 892
+    },
+    {
+      "name": "Dining_Pedestal_0.27",
+      "triangles": 380
+    },
+    {
+      "name": "Dining_Pedestal_-0.86",
+      "triangles": 380
+    },
+    {
+      "name": "Dining_Table_Oval",
+      "triangles": 892
+    },
+    {
+      "name": "Floor_Oak",
+      "triangles": 188
+    },
+    {
+      "name": "Glassware_0",
+      "triangles": 572
+    },
+    {
+      "name": "Glassware_1",
+      "triangles": 572
+    },
+    {
+      "name": "Glassware_2",
+      "triangles": 572
+    },
+    {
+      "name": "Glassware_3",
+      "triangles": 572
+    },
+    {
+      "name": "Glassware_4",
+      "triangles": 572
+    },
+    {
+      "name": "Glassware_5",
+      "triangles": 572
+    },
+    {
+      "name": "Island_Reed_00",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_01",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_02",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_03",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_04",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_05",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_06",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_07",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_08",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_09",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_10",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_11",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_12",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_13",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_14",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_15",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_16",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_17",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_18",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_19",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_20",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_21",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_22",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_23",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_24",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_25",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_26",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_27",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_28",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_29",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_30",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_31",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_32",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_33",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_34",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_35",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_36",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_37",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reed_38",
+      "triangles": 188
+    },
+    {
+      "name": "Island_Reeded_Core",
+      "triangles": 892
+    },
+    {
+      "name": "Island_Waterfall_Top",
+      "triangles": 188
+    },
+    {
+      "name": "Pendant_Brushed_Brass_0",
+      "triangles": 476
+    },
+    {
+      "name": "Pendant_Brushed_Brass_1",
+      "triangles": 476
+    },
+    {
+      "name": "Pendant_Cable_0",
+      "triangles": 380
+    },
+    {
+      "name": "Pendant_Cable_1",
+      "triangles": 380
+    },
+    {
+      "name": "Pendant_Diffuser_0",
+      "triangles": 892
+    },
+    {
+      "name": "Pendant_Diffuser_1",
+      "triangles": 892
+    },
+    {
+      "name": "Wall_Entry_Return",
+      "triangles": 188
+    },
+    {
+      "name": "Wall_Polished_Plaster",
+      "triangles": 188
+    },
+    {
+      "name": "Waterfall_Return_1",
+      "triangles": 188
+    },
+    {
+      "name": "Waterfall_Return_-1",
+      "triangles": 188
+    }
+  ],
+  "materialSlots": [
+    {
+      "name": "Marble | honed slab.003",
+      "source": "Poly Haven",
+      "asset": "marble_01",
+      "url": "https://polyhaven.com/a/marble_01",
+      "resolution": 2048,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "marble_01__ao__2048-marble_01__rough__2048",
+        "normal": "nor_gl",
+        "occlusion": "marble_01__ao__2048-marble_01__rough__2048"
+      }
+    },
+    {
+      "name": "Brass | satin patina.003",
+      "source": "Poly Haven",
+      "asset": "metal_plate_02",
+      "url": "https://polyhaven.com/a/metal_plate_02",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "linearTint": [
+        0.88,
+        0.5,
+        0.19
+      ],
+      "finish": "Brass-coloured metal plate scan; alloy unverified",
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "metal_plate_02__ao__1024-metal_plate_02__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "metal_plate_02__ao__1024-metal_plate_02__rough__1024"
+      }
+    },
+    {
+      "name": "Walnut | open grain.003",
+      "source": "Poly Haven",
+      "asset": "natural_walnut_veneer",
+      "url": "https://polyhaven.com/a/natural_walnut_veneer",
+      "resolution": 2048,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "natural_walnut_veneer__ao__2048-natural_walnut_veneer__rough__2048",
+        "normal": "nor_gl",
+        "occlusion": "natural_walnut_veneer__ao__2048-natural_walnut_veneer__rough__2048"
+      }
+    },
+    {
+      "name": "Boucle | oatmeal.003",
+      "source": "Poly Haven",
+      "asset": "fabric_pattern_07",
+      "url": "https://polyhaven.com/a/fabric_pattern_07",
+      "resolution": 2048,
+      "channels": {
+        "albedo": "col_1",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+      "linearTint": [
+        0.98,
+        0.89,
+        0.71
+      ],
+      "textures": {
+        "albedo": "undyed",
+        "roughness": "fabric_pattern_07__ao__2048-fabric_pattern_07__rough__2048",
+        "normal": "nor_gl",
+        "occlusion": "fabric_pattern_07__ao__2048-fabric_pattern_07__rough__2048"
+      }
+    },
+    {
+      "name": "Glass | clear green edge.002",
+      "source": "Poly Haven",
+      "asset": "metal_plate_02",
+      "url": "https://polyhaven.com/a/metal_plate_02",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "linearTint": [
+        0.9,
+        0.99,
+        0.94
+      ],
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "metal_plate_02__ao__1024-metal_plate_02__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "metal_plate_02__ao__1024-metal_plate_02__rough__1024"
+      }
+    },
+    {
+      "name": "Ceramic | umber.003",
+      "source": "Poly Haven",
+      "asset": "white_plaster_02",
+      "url": "https://polyhaven.com/a/white_plaster_02",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "linearTint": [
+        0.12,
+        0.061,
+        0.034
+      ],
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "white_plaster_02__ao__1024-white_plaster_02__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "white_plaster_02__ao__1024-white_plaster_02__rough__1024"
+      }
+    },
+    {
+      "name": "Parchment | lamp glow.003",
+      "source": "Poly Haven",
+      "asset": "fabric_pattern_07",
+      "url": "https://polyhaven.com/a/fabric_pattern_07",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "col_1",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+      "linearTint": [
+        0.98,
+        0.83,
+        0.54
+      ],
+      "textures": {
+        "albedo": "undyed",
+        "roughness": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024"
+      }
+    },
+    {
+      "name": "Plaster | mushroom.003",
+      "source": "Poly Haven",
+      "asset": "white_plaster_02",
+      "url": "https://polyhaven.com/a/white_plaster_02",
+      "resolution": 2048,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "white_plaster_02__ao__2048-white_plaster_02__rough__2048",
+        "normal": "nor_gl",
+        "occlusion": "white_plaster_02__ao__2048-white_plaster_02__rough__2048"
+      }
+    }
+  ],
+  "architecturalAO": {
+    "file": "kitchen.ao.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "source": "procedural-baked: ray-traced in Blender from room geometry",
+    "projection": "kitchen.ao.json"
+  }
+}

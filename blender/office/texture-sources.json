@@ -1,0 +1,163 @@
+{
+  "Wool | sand rib": {
+    "source": "Poly Haven",
+    "asset": "fabric_pattern_07",
+    "url": "https://polyhaven.com/a/fabric_pattern_07",
+    "resolution": 1024,
+    "channels": {
+      "albedo": "col_1",
+      "roughness": "Rough",
+      "normal": "nor_gl",
+      "occlusion": "AO"
+    },
+    "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+    "linearTint": [
+      0.65,
+      0.5,
+      0.34
+    ]
+  },
+  "Velvet | olive": {
+    "source": "Poly Haven",
+    "asset": "fabric_pattern_07",
+    "url": "https://polyhaven.com/a/fabric_pattern_07",
+    "resolution": 1024,
+    "channels": {
+      "albedo": "col_1",
+      "roughness": "Rough",
+      "normal": "nor_gl",
+      "occlusion": "AO"
+    },
+    "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+    "linearTint": [
+      0.29,
+      0.38,
+      0.16
+    ]
+  },
+  "Parchment | lamp glow": {
+    "source": "Poly Haven",
+    "asset": "fabric_pattern_07",
+    "url": "https://polyhaven.com/a/fabric_pattern_07",
+    "resolution": 1024,
+    "channels": {
+      "albedo": "col_1",
+      "roughness": "Rough",
+      "normal": "nor_gl",
+      "occlusion": "AO"
+    },
+    "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+    "linearTint": [
+      0.98,
+      0.83,
+      0.54
+    ]
+  },
+  "Brass | satin patina": {
+    "source": "Poly Haven",
+    "asset": "metal_plate_02",
+    "url": "https://polyhaven.com/a/metal_plate_02",
+    "resolution": 1024,
+    "channels": {
+      "albedo": "Diffuse",
+      "roughness": "Rough",
+      "normal": "nor_gl",
+      "occlusion": "AO"
+    },
+    "linearTint": [
+      0.88,
+      0.5,
+      0.19
+    ],
+    "finish": "Brass-coloured metal plate scan; alloy unverified"
+  },
+  "Plaster | mushroom": {
+    "source": "Poly Haven",
+    "asset": "white_plaster_02",
+    "url": "https://polyhaven.com/a/white_plaster_02",
+    "resolution": 2048,
+    "channels": {
+      "albedo": "Diffuse",
+      "roughness": "Rough",
+      "normal": "nor_gl",
+      "occlusion": "AO"
+    }
+  },
+  "Linen | flax": {
+    "source": "Poly Haven",
+    "asset": "fabric_pattern_07",
+    "url": "https://polyhaven.com/a/fabric_pattern_07",
+    "resolution": 1024,
+    "channels": {
+      "albedo": "col_1",
+      "roughness": "Rough",
+      "normal": "nor_gl",
+      "occlusion": "AO"
+    },
+    "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+    "linearTint": [
+      0.94,
+      0.83,
+      0.67
+    ]
+  },
+  "Walnut | open grain": {
+    "source": "Poly Haven",
+    "asset": "natural_walnut_veneer",
+    "url": "https://polyhaven.com/a/natural_walnut_veneer",
+    "resolution": 2048,
+    "channels": {
+      "albedo": "Diffuse",
+      "roughness": "Rough",
+      "normal": "nor_gl",
+      "occlusion": "AO"
+    }
+  },
+  "Ceramic | umber": {
+    "source": "Poly Haven",
+    "asset": "white_plaster_02",
+    "url": "https://polyhaven.com/a/white_plaster_02",
+    "resolution": 1024,
+    "channels": {
+      "albedo": "Diffuse",
+      "roughness": "Rough",
+      "normal": "nor_gl",
+      "occlusion": "AO"
+    },
+    "linearTint": [
+      0.12,
+      0.061,
+      0.034
+    ]
+  },
+  "Boucle | oatmeal": {
+    "source": "Poly Haven",
+    "asset": "fabric_pattern_07",
+    "url": "https://polyhaven.com/a/fabric_pattern_07",
+    "resolution": 2048,
+    "channels": {
+      "albedo": "col_1",
+      "roughness": "Rough",
+      "normal": "nor_gl",
+      "occlusion": "AO"
+    },
+    "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+    "linearTint": [
+      0.98,
+      0.89,
+      0.71
+    ]
+  },
+  "Marble | honed slab": {
+    "source": "Poly Haven",
+    "asset": "marble_01",
+    "url": "https://polyhaven.com/a/marble_01",
+    "resolution": 2048,
+    "channels": {
+      "albedo": "Diffuse",
+      "roughness": "Rough",
+      "normal": "nor_gl",
+      "occlusion": "AO"
+    }
+  }
+}

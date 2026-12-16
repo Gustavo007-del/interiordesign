@@ -1,0 +1,136 @@
+@import "tailwindcss" source(none);
+@source "../components";
+@source ".";
+
+:root {
+  --ivory: #f4efe7;
+  --stone: #d9cfc1;
+  --espresso: #1b1510;
+  --brass: #b08d57;
+  --sage: #7c8a76;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --display: "Cormorant Garamond", Georgia, serif;
+  --gutter: clamp(24px, 5.5vw, 140px);
+  --pad: clamp(28px, 7vw, 180px);
+}
+body {
+  background: var(--espresso);
+  color: var(--ivory);
+  font-family: "Inter Variable", sans-serif;
+}
+main,
+footer {
+  position: relative;
+}
+.backdrop {
+  background: var(--espresso);
+  pointer-events: none;
+}
+.backdrop > div {
+  opacity: 0;
+  transition: opacity 0.8s var(--ease);
+}
+.backdrop[data-phase="ready"] > div {
+  opacity: 1;
+}
+button,
+a {
+  cursor: pointer;
+  transition:
+    background 0.45s,
+    color 0.45s,
+    scale 0.45s var(--ease),
+    border-color 0.45s;
+}
+button:active {
+  scale: 0.94;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+:focus-visible {
+  outline: 2px solid var(--ivory);
+  outline-offset: 4px;
+  box-shadow: 0 0 0 5px var(--espresso);
+}
+.curtain {
+  background: var(--espresso);
+  color: var(--stone);
+}
+.curtain path {
+  stroke-dasharray: 1;
+  animation: draw 1.5s var(--ease) both;
+}
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.cursor-layer {
+  display: none;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .custom-pointer,
+  .custom-pointer *:not(input, select, textarea) {
+    cursor: none;
+  }
+  .custom-pointer .cursor-layer {
+    display: block;
+  }
+}
+.dot,
+.ring {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 50%;
+  translate: -50% -50%;
+  will-change: transform;
+}
+.dot {
+  width: 5px;
+  height: 5px;
+  background: var(--ivory);
+  box-shadow: 0 0 3px #1b1510aa;
+}
+.ring {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #f4efe7bb;
+  transition:
+    width 0.55s var(--ease),
+    height 0.55s var(--ease);
+}
+.ring[data-active="true"] {
+  width: 68px;
+  height: 68px;
+}
+.ring span {
+  position: absolute;
+  bottom: 110%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px;
+  color: var(--ivory);
+  background: var(--espresso);
+  padding: 4px 8px;
+  border-radius: 14px;
+}
+.ring span:empty {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .curtain {
+    display: none;
+  }
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "file": "public/models/maquette.glb",
+  "bytes": 1097956,
+  "triangles": 15128,
+  "meshes": 26,
+  "materials": 8,
+  "images": [
+    {
+      "name": "nor_gl",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "natural_walnut_veneer__ao__1024-natural_walnut_veneer__rough__1024",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "diffuse",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "nor_gl",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "undyed",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "nor_gl",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "marble_01__ao__1024-marble_01__rough__1024",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "diffuse",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "nor_gl",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "white_plaster_02__ao__1024-white_plaster_02__rough__1024",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "diffuse",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "models": [
+    {
+      "name": "Craft_Bed_Frame",
+      "triangles": 892
+    },
+    {
+      "name": "Craft_Bed_Pillows",
+      "triangles": 892
+    },
+    {
+      "name": "Craft_Bed_Quilt",
+      "triangles": 892
+    },
+    {
+      "name": "Craft_Dining_Chair_0",
+      "triangles": 892
+    },
+    {
+      "name": "Craft_Dining_Chair_1",
+      "triangles": 892
+    },
+    {
+      "name": "Craft_Dining_Chair_2",
+      "triangles": 892
+    },
+    {
+      "name": "Craft_Dining_Chair_3",
+      "triangles": 892
+    },
+    {
+      "name": "Craft_Dining_Table",
+      "triangles": 892
+    },
+    {
+      "name": "Craft_Kitchen_Island",
+      "triangles": 188
+    },
+    {
+      "name": "Craft_Salon_Armchair",
+      "triangles": 892
+    },
+    {
+      "name": "Craft_Salon_Curved_Back",
+      "triangles": 892
+    },
+    {
+      "name": "Craft_Salon_Rug",
+      "triangles": 892
+    },
+    {
+      "name": "Craft_Salon_Sofa",
+      "triangles": 892
+    },
+    {
+      "name": "Craft_Salon_Table",
+      "triangles": 892
+    },
+    {
+      "name": "Deliver_Luminaire_0",
+      "triangles": 284
+    },
+    {
+      "name": "Deliver_Luminaire_1",
+      "triangles": 284
+    },
+    {
+      "name": "Deliver_Luminaire_2",
+      "triangles": 284
+    },
+    {
+      "name": "Deliver_Luminaire_3",
+      "triangles": 284
+    },
+    {
+      "name": "Design_Wall_00",
+      "triangles": 188
+    },
+    {
+      "name": "Design_Wall_01",
+      "triangles": 188
+    },
+    {
+      "name": "Design_Wall_02",
+      "triangles": 188
+    },
+    {
+      "name": "Design_Wall_03",
+      "triangles": 188
+    },
+    {
+      "name": "Design_Wall_04",
+      "triangles": 188
+    },
+    {
+      "name": "Design_Wall_05",
+      "triangles": 188
+    },
+    {
+      "name": "Discover_Cutaway_Plinth",
+      "triangles": 892
+    },
+    {
+      "name": "Discover_Floor_Plan",
+      "triangles": 188
+    }
+  ],
+  "materialSlots": [
+    {
+      "name": "Walnut | open grain.005",
+      "source": "Poly Haven",
+      "asset": "natural_walnut_veneer",
+      "url": "https://polyhaven.com/a/natural_walnut_veneer",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "natural_walnut_veneer__ao__1024-natural_walnut_veneer__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "natural_walnut_veneer__ao__1024-natural_walnut_veneer__rough__1024"
+      }
+    },
+    {
+      "name": "Boucle | oatmeal.005",
+      "source": "Poly Haven",
+      "asset": "fabric_pattern_07",
+      "url": "https://polyhaven.com/a/fabric_pattern_07",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "col_1",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+      "linearTint": [
+        0.98,
+        0.89,
+        0.71
+      ],
+      "textures": {
+        "albedo": "undyed",
+        "roughness": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024"
+      }
+    },
+    {
+      "name": "Linen | flax.005",
+      "source": "Poly Haven",
+      "asset": "fabric_pattern_07",
+      "url": "https://polyhaven.com/a/fabric_pattern_07",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "col_1",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+      "linearTint": [
+        0.94,
+        0.83,
+        0.67
+      ],
+      "textures": {
+        "albedo": "undyed",
+        "roughness": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024"
+      }
+    },
+    {
+      "name": "Velvet | olive.005",
+      "source": "Poly Haven",
+      "asset": "fabric_pattern_07",
+      "url": "https://polyhaven.com/a/fabric_pattern_07",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "col_1",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+      "linearTint": [
+        0.29,
+        0.38,
+        0.16
+      ],
+      "textures": {
+        "albedo": "undyed",
+        "roughness": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024"
+      }
+    },
+    {
+      "name": "Marble | honed slab.005",
+      "source": "Poly Haven",
+      "asset": "marble_01",
+      "url": "https://polyhaven.com/a/marble_01",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "marble_01__ao__1024-marble_01__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "marble_01__ao__1024-marble_01__rough__1024"
+      }
+    },
+    {
+      "name": "Wool | sand rib.005",
+      "source": "Poly Haven",
+      "asset": "fabric_pattern_07",
+      "url": "https://polyhaven.com/a/fabric_pattern_07",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "col_1",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+      "linearTint": [
+        0.65,
+        0.5,
+        0.34
+      ],
+      "textures": {
+        "albedo": "undyed",
+        "roughness": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024"
+      }
+    },
+    {
+      "name": "Parchment | lamp glow.005",
+      "source": "Poly Haven",
+      "asset": "fabric_pattern_07",
+      "url": "https://polyhaven.com/a/fabric_pattern_07",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "col_1",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "albedoProcessing": "Scan luminance high-pass over neutral yarn; original check dye removed",
+      "linearTint": [
+        0.98,
+        0.83,
+        0.54
+      ],
+      "textures": {
+        "albedo": "undyed",
+        "roughness": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "fabric_pattern_07__ao__1024-fabric_pattern_07__rough__1024"
+      }
+    },
+    {
+      "name": "Plaster | mushroom.005",
+      "source": "Poly Haven",
+      "asset": "white_plaster_02",
+      "url": "https://polyhaven.com/a/white_plaster_02",
+      "resolution": 1024,
+      "channels": {
+        "albedo": "Diffuse",
+        "roughness": "Rough",
+        "normal": "nor_gl",
+        "occlusion": "AO"
+      },
+      "textures": {
+        "albedo": "diffuse",
+        "roughness": "white_plaster_02__ao__1024-white_plaster_02__rough__1024",
+        "normal": "nor_gl",
+        "occlusion": "white_plaster_02__ao__1024-white_plaster_02__rough__1024"
+      }
+    }
+  ]
+}
